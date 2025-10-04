@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.env
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_convert/
+
+# Data & outputs
+outputs/
+outputs/**
+checkpoints/
+models/
+*.pt
+*.pth
+*.bin
+*.onnx
+*.safetensors
+*.webm
+*.mp4
+*.gif
+*.webp
+*.avi
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.aac
+*.m4a
+
+# Colab & temp artifacts
+content/
+sample_data/
+*.tmp
+*.log
+*.cache/
+.cache/
+
+# ComfyUI caches
+ComfyUI/
+ComfyUI/**
+
+# VSCode/Cursor
+.vscode/
+.history/

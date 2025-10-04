@@ -1,0 +1,36 @@
+# Base notebook environment
+jupyter
+ipykernel
+ipython
+ipywidgets
+
+# Core utilities
+numpy
+PyYAML
+omegaconf
+safetensors
+tqdm
+
+# PyTorch stack
+torch
+torchvision
+torchaudio
+
+# Computer vision, video, and media I/O
+opencv-python
+imageio
+moviepy
+soundfile
+mediapipe
+face-alignment
+decord
+av
+ffmpeg-python
+pillow
+
+# Diffusion/ML ecosystem
+accelerate
+xformers
+diffusers
+transformers
+huggingface-hub[cli]
